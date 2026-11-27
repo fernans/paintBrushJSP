@@ -1,0 +1,54 @@
+
+2012.04.19 19:19:42 (Thu)------------Start of Session-----------------
+Blat v3.0.2 (build : Apr  8 2012 23:20:30)
+32-bit Windows, Full, Unicode
+Sending body.txt to XXX-XXX-XXX — private email
+Subject: DigitalPaint mail
+Login name is XXX-XXX-XXX — private email
+Attached binary file: capture_19042012_1919.jpg
+2012.04.19 19:19:53 (Thu)-------------End of Session------------------
+
+2012.04.19 19:25:17 (Thu)------------Start of Session-----------------
+Blat v3.0.2 (build : Apr  8 2012 23:20:30)
+32-bit Windows, Full, Unicode
+Sending body.txt to XXX-XXX-XXX — private email
+Subject: DigitalPaint mail
+Login name is XXX-XXX-XXX — private email
+Attached binary file: capture_19042012_1925.jpg
+2012.04.19 19:25:26 (Thu)-------------End of Session------------------
+
+2012.04.19 19:59:09 (Thu)------------Start of Session-----------------
+Blat v3.0.2 (build : Apr  8 2012 23:20:30)
+32-bit Windows, Full, Unicode
+Sending body.txt to XXX-XXX-XXX — private email
+Subject: DigitalPaint mail
+Login name is XXX-XXX-XXX — private email
+Attached binary file: mifoto.jpg
+2012.04.19 19:59:20 (Thu)-------------End of Session------------------
+
+2012.04.19 20:01:26 (Thu)------------Start of Session-----------------
+Blat v3.0.2 (build : Apr  8 2012 23:20:30)
+32-bit Windows, Full, Unicode
+Sending body.txt to XXX-XXX-XXX — private email
+Subject: DigitalPaint mail
+Login name is XXX-XXX-XXX — private email
+Attached binary file: mifoto.jpg
+2012.04.19 20:01:37 (Thu)-------------End of Session------------------
+
+2012.04.19 20:03:48 (Thu)------------Start of Session-----------------
+Blat v3.0.2 (build : Apr  8 2012 23:20:30)
+32-bit Windows, Full, Unicode
+Sending body.txt to XXX-XXX-XXX — private email
+Subject: DigitalPaint mail
+Login name is XXX-XXX-XXX — private email
+Attached binary file: mifoto.jpg
+2012.04.19 20:03:58 (Thu)-------------End of Session------------------
+
+2012.04.19 21:54:12 (Thu)------------Start of Session-----------------
+Blat v3.0.2 (build : Apr  8 2012 23:20:30)
+32-bit Windows, Full, Unicode
+Sending body.txt to XXX-XXX-XXX — private email
+Subject: DigitalPaint mail
+Login name is XXX-XXX-XXX — private email
+Attached binary file: mifoto.jpg
+2012.04.19 21:54:24 (Thu)-------------End of Session------------------

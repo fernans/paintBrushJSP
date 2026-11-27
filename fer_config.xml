@@ -1,0 +1,55 @@
+﻿<config>
+
+	<general flipH="true" flipV="false" >
+		<clear icon="data/icono_clear_all.png" x="0.02" y="0.9" scale="0.5" tecla="C" />
+		<save icon="data/icono_guardar.png" x="0.06" y="0.9" scale="0.5" url="capture/" tecla="V" />
+		<print icon="data/icono_guardar.png" x="0.06" y="0.85" scale="0.5" tecla="P" />
+		<gray icon="data/icono_color_BW.png" x="0.12" y="0.85" scale="0.5" time="2" tecla="H" />
+		<borde icon="data/icono_stroke.png" tick="data/tick.png" x="0.95" y="0.9" scale="0.5" alpha="0.8" size="2" r="0" g="0" b="0" tecla="B" />
+		<gotas icon="data/icono_stroke.png" tick="data/tick.png" x="0.95" y="0.95" scale="0.5" spacing="100" size="0.5" vel="1" largo="100" spacingVar="0.5" sizeVar="0" velVar="1" largoVar="0.9" tecla="G" />
+	</general>
+	
+	<murales icon="data/icono_clear_all.png" x="0.1" y="0.1" scale="0.5" scaleMin="0.1" scaleMax="0.5" time="2" tecla="M">
+		<mask icon="data/icono_clear_all.png" x="0.22" y="0.1" scale="0.5" tecla="L" />
+		<next icon="data/icono_cambiar_fondo.png" x="0.14" y="0.1" scale="0.5" tecla="." />
+		<prev icon="data/icono_cambiar_fondo.png" x="0.18" y="0.1" scale="0.5" tecla="," />
+		<mural url="data/fondo_rosa.jpg" />
+		<mural url="data/fondo_blanco.jpg" />
+		<mural url="data/fondo_gris.jpg" />
+		<mural url="data/fondo_negro.jpg" />
+	</murales>
+
+	<fondos>
+		<next icon="data/icono_cambiar_fondo.png" x="0.12" y="0.9" scale="0.5" tecla="X" />
+		<prev icon="data/icono_cambiar_fondo.png" x="0.16" y="0.9" scale="0.5" tecla="Z" />
+		<fondo url="data/fondo_rosa.jpg" />
+		<fondo url="data/fondo_blanco.jpg" />
+		<fondo url="data/fondo_gris.jpg" />
+		<fondo url="data/fondo_negro.jpg" />
+	</fondos>
+
+	<pinceles spacing="0.05" size="1" icon="data/over_colores_y_gomas.png" scale="0.5" >
+		<pincel url="data/pincel_small.png" icon="data/icono_spray_small.png" x="0.22" y="0.9" scale="0.5" tecla="Q" />
+		<pincel url="data/pincel_big.png" icon="data/icono_spray_grande.png" x="0.26" y="0.9" scale="0.5" tecla="W" />
+		<pincel url="data/pincel_bisel.png" icon="data/icono_bisel.png" x="0.3" y="0.9" scale="0.5" tecla="E" spacing="1" size="2" />
+		<pincel url="data/pincel_brocha.png" icon="data/icono_brocha.png" x="0.34" y="0.9" scale="0.5" tecla="R" />
+		<pincel url="data/pincel_small.png" icon="data/icono_eraser_small.png" x="0.38" y="0.9" scale="0.5" goma="true" tecla="A" />
+		<pincel url="data/pincel_big.png" icon="data/icono_eraser_big.png" x="0.42" y="0.9" scale="0.5" goma="true" tecla="S" />
+	</pinceles>
+
+	<colores icon="data/tick.png" scale="0.5" >
+		<color icon="data/icono_colores.png" x="0.6"  y="0.9" scale="0.5" r="1" g="1" b="1" tint="true" tecla="1" />
+		<color icon="data/icono_colores.png" x="0.64" y="0.9" scale="0.5" r="0" g="0" b="0" tint="true" tecla="2" />
+		<color icon="data/icono_colores.png" x="0.68" y="0.9" scale="0.5" r="0.45" g="0.45" b="0.45" tint="true" tecla="3" />
+		<color icon="data/icono_colores.png" x="0.72" y="0.9" scale="0.5" r="0.77" g="0.77" b="0.77" tint="true" tecla="4" />
+		<color icon="data/icono_colores.png" x="0.76" y="0.9" scale="0.5" r="0.87" g="0.13" b="0.48" tint="true" tecla="5" />
+		<color icon="data/icono_colores.png" x="0.8"  y="0.9" scale="0.5" r="0.97" g="0.51" b="0.61" tint="true" tecla="6" />
+		<color icon="data/icono_colores.png" x="0.84" y="0.9" scale="0.5" r="0.64" g="0" b="0" tint="false" tecla="7" />
+		<color icon="data/icono_colores.png" x="0.88" y="0.9" scale="0.5" r="0.25" g="0" b="0.32" tint="true" tecla="8" />
+	</colores>
+
+	<adornos>
+		<adorno url="data/icono_guardar.png" x="0.1" y="0.1" />
+	</adornos>
+
+</config>

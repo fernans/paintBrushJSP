@@ -1,0 +1,32 @@
+<config>
+
+	<general>
+
+	   <!-- ELIMINAR ESTO:
+		<mural icon="data/icono_clear_all.png" x="0.1" y="0.1" scale="0.5" scaleMin="0.1" scaleMax="0.5" time="2" tecla="M" />
+	    -->
+
+	</general>
+
+
+	<murales icon="data/icono_clear_all.png" x="0.1" y="0.1" scale="0.5" scaleMin="0.1" scaleMax="0.5" time="2" tecla="M">
+		<mask icon="data/icono_clear_all.png" x="0.22" y="0.1" scale="0.5" tecla="L" />
+		<next icon="data/icono_cambiar_fondo.png" x="0.14" y="0.1" scale="0.5" tecla="." />
+		<prev icon="data/icono_cambiar_fondo.png" x="0.18" y="0.1" scale="0.5" tecla="," />
+		<mural url="data/fondo_rosa.jpg" />
+		<mural url="data/fondo_blanco.jpg" />
+		<mural url="data/fondo_gris.jpg" />
+		<mural url="data/fondo_negro.jpg" />
+	</murales>
+
+
+
+	<fondos> ... </fondos>
+
+	<pinceles> ...	</pinceles>
+
+	<colores> ... </colores>
+
+	<adornos> ... </adornos>
+
+</config>
